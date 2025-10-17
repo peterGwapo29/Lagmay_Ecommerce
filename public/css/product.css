@@ -1,0 +1,452 @@
+:root{
+    --powder-blue: #b0e0e6;
+    --secondary-blue: #79acb3;
+    --text-color: #383333;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--light-bg);
+  color: var(--text-color);
+}
+
+.page-title {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.primary-btn{
+  background-color: var(--powder-blue);
+  color: #383333;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.primary-btn:hover{
+  opacity: 0.8;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Container & Card */
+.page-container {
+  padding: 20px;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  margin-top: 15px;
+}
+
+.card-title {
+  font-size: 18px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: var(--powder-blue);
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+
+.cancel-btn {
+  background: #e5e7eb;
+  color: #333;
+}
+
+.cancel-btn:hover {
+  background: #d1d5db;
+}
+
+/* Table */
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+table th {
+  background: var(--secondary-blue);
+  color: #fff;
+  font-weight: 500;
+}
+
+table tr:hover {
+  background: #f3f4f6;
+}
+
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(4px);
+  z-index: 50;
+  transition: opacity 0.3s ease;
+}
+
+/* Modal Box */
+.modal-box {
+  background: #fff;
+  width: 500px;
+  max-width: 95%;
+  max-height: 90vh; /* limit total height */
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(86, 51, 117, 0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: scaleUp 0.3s ease;
+}
+
+@keyframes scaleUp {
+  0% { transform: scale(0.95); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* Header - fixed */
+.modal-header {
+  background: var(--powder-blue);
+  color: #fff;
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.modal-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.close-btn {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 1.6rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.close-btn:hover {
+  color: #cd2013;
+  transform: rotate(90deg);
+}
+
+/* Scrollable Form Area */
+.modal-form {
+  padding: 1.5rem;
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* Optional: customize scrollbar */
+.modal-form::-webkit-scrollbar {
+  width: 8px;
+}
+
+.modal-form::-webkit-scrollbar-thumb {
+  background: var(--powder-blue);
+  border-radius: 4px;
+}
+
+.modal-form::-webkit-scrollbar-thumb:hover {
+  background: #472a63;
+}
+
+/* Inputs & Labels */
+.form-group {
+  margin-bottom: 1.1rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.45rem;
+  color: var(--text-color);
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid rgb(61, 55, 55);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: var(--powder-blue);
+  box-shadow: 0 0 0 3px rgba(86, 51, 117, 0.15);
+}
+
+/* Image Preview */
+.preview-container {
+  margin-top: 0.8rem;
+  text-align: center;
+}
+
+.preview-container img {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+/* Footer buttons */
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #eee;
+  flex-shrink: 0;
+}
+
+.btn {
+  padding: 0.6rem 1.25rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+}
+
+.cancel-btn {
+  background: #eee;
+  color: #333;
+}
+
+.cancel-btn:hover {
+  background: #ddd;
+}
+
+/* Hide modal when inactive */
+.hidden {
+  display: none !important;
+}
+
+#dt-length-0{
+  padding: 5px 32px;
+}
+
+/* ============================= */
+/* 💜 EDIT PRODUCT MODAL STYLES  */
+/* ============================= */
+
+#editProductModal.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(4px);
+  z-index: 60;
+  transition: opacity 0.3s ease;
+}
+
+.edit-modal {
+  background: #fff;
+  width: 500px;
+  max-width: 95%;
+  max-height: 90vh;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(86, 51, 117, 0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: scaleUp 0.3s ease;
+}
+
+/* Header (purple sticky bar like add modal) */
+.modal-title.edit-title {
+  background: var(--powder-blue);
+  color: #fff;
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+/* Scrollable form area */
+#editProductForm {
+  padding: 1.5rem;
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* Scrollbar */
+#editProductForm::-webkit-scrollbar {
+  width: 8px;
+}
+#editProductForm::-webkit-scrollbar-thumb {
+  background: var(--powder-blue);
+  border-radius: 4px;
+}
+#editProductForm::-webkit-scrollbar-thumb:hover {
+  background: #472a63;
+}
+
+/* Form group */
+#editProductForm .form-group {
+  margin-bottom: 1.1rem;
+}
+#editProductForm .form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.45rem;
+  color: var(--text-color);
+}
+#editProductForm .form-group input,
+#editProductForm .form-group select {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid rgb(70, 64, 64);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+#editProductForm .form-group input:focus,
+#editProductForm .form-group select:focus {
+  outline: none;
+  border-color: var(--powder-blue);
+  box-shadow: 0 0 0 3px rgba(86, 51, 117, 0.15);
+}
+
+/* Image Preview */
+#editImagePreviewContainer.preview-container {
+  margin-top: 0.8rem;
+  text-align: center;
+}
+#editImagePreviewContainer img {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer (buttons area) */
+#editProductForm .modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #eee;
+  flex-shrink: 0;
+}
+
+/* Buttons */
+#editProductForm .btn {
+  padding: 0.6rem 1.25rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+}
+
+#editProductForm .cancel-btn {
+  background: #eee;
+  color: #333;
+}
+#editProductForm .cancel-btn:hover {
+  background: #ddd;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px; /* space between buttons */
+}
+
+/* Common button styles */
+.button-group button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px; /* space between icon and text */
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Edit button */
+.btn-edit {
+    background-color: #3498db; /* blue */
+    color: #fff;
+}
+.btn-edit:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+}
+
+/* Delete button */
+.btn-delete {
+    background-color: #e74c3c; /* red */
+    color: #fff;
+}
+.btn-delete:hover {
+    background-color: #c0392b;
+    transform: translateY(-2px);
+}
+
+/* SVG icon inside button */
+.button-group button svg {
+    stroke: currentColor; /* inherit button text color */
+    width: 16px;
+    height: 16px;
+    transition: transform 0.3s ease;
+}
+
+/* Optional: icon animation on hover */
+.button-group button:hover svg {
+    transform: scale(1.1);
+}

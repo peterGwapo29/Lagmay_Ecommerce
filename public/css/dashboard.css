@@ -1,0 +1,169 @@
+:root {
+  --primary-color: #8ecae6;   /* Powder Blue */
+  --secondary-color: #219ebc; /* Medium Blue */
+  --accent-color: #ffb703;    /* Soft Gold Accent */
+  --background: #f5f9ff;      /* Light Powder Background */
+  --card-bg: #ffffff;
+  --text-color: #222;
+}
+
+/* Layout */
+.dashboard-container {
+  min-height: 100vh;
+  background: var(--background);
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Topbar */
+.topbar {
+  background: var(--primary-color);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.topbar .logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 500;
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+/* Main Content */
+.dashboard-content {
+  padding: 40px;
+  flex: 1;
+}
+
+/* Stat Cards */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  background: var(--card-bg);
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+.stat-card h3 {
+  font-size: 16px;
+  color: #555;
+}
+
+.stat-card p {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--secondary-color);
+  margin-top: 8px;
+}
+
+/* Overview Section */
+.overview-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.overview-card {
+  background: var(--card-bg);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+}
+
+.overview-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--secondary-color);
+  margin-bottom: 10px;
+}
+
+.overview-card .profit {
+  font-size: 22px;
+  color: var(--accent-color);
+  font-weight: 700;
+}
+
+.overview-card small {
+  color: #777;
+}
+
+/* Center Chart Circle */
+.chart-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.chart-circle {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 10px solid var(--primary-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: var(--secondary-color);
+  font-size: 22px;
+  margin-top: 10px;
+}
+
+/* Activity List */
+.overview-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.overview-card ul li {
+  padding: 8px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Chart Card */
+.chart-card {
+  background: var(--card-bg);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+}
+
+.chart-card h3 {
+  font-size: 18px;
+  color: var(--secondary-color);
+  margin-bottom: 15px;
+}
